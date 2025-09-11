@@ -1,80 +1,51 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WedStory</title>
-  <!-- Link Swiper's CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.12.1/css/all.css" crossorigin="anonymous">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedstory</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-     <header>
-        <h1 class="Logo">Wedstory</h1>
-        <a href="#"><i class="fas fa-user-circle"></i> Perfil</a>
+    <header>
+        <nav>
+            <b><a href="index.html" class="wedstory">Wedstory</a></b>
+
+            <ul class="menu">
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Tutorial</a></li>
+            </ul>
+        </nav>
     </header>
+    <br>
+    <br>
 
-    <section class="main swiper mySwiper">
-    <section class="wrapper swiper-wrapper">
-        <article class="slide swiper-slide">
-        <figure>
-            <img src="imgs/image 25.svg" alt="Casal" class="image" />
-            <figcaption class="image-data">
-            <h2>Personalize seu site</h2>
-            <a href="#" class="button">Começar Agora</a>
-            </figcaption>
-        </figure>
-        </article>
+    <main>  
+        <img src="assets/Comp_Cel.png" alt="Imagem do App" class="img-app">
+        <section class="conteudo">
+            <button class="btn">Começar agora</button>
+            <p>
+                Planeje, celebre e compartilhe cada momento 
+                <br>
+                Tudo para celebrar o amor em um só clique!  
+            </p>
+        </section>
+    </main>
 
-        <article class="slide swiper-slide">
-        <figure>
-            <img src="imgs/Rectangle 24.svg" alt="Champagne" class="image" />
-            <figcaption class="image-data">
-            <h2>Lista de Convidados </h2>
-            <a href="#" class="button">Começar Agora</a>
-            </figcaption>
-        </figure>
-        </article>
-
-        <article class="slide swiper-slide">
-        <figure>
-            <img src="imgs/Rectangle 24 (1).svg" alt="Alianças" class="image" />
-            <figcaption class="image-data">
-            <h2>Lista de Presentes</h2>
-            <a href="#" class="button">Começar Agora</a>
-            </figcaption>
-        </figure>
-        </article>
-    </section>
-
-    <button class="swiper-button-next nav-btn"></button>
-    <button class="swiper-button-prev nav-btn"></button>
-    <nav class="swiper-pagination" aria-label="Controle de slides"></nav>
-    </section>
+    <br>
+    <br>
 
     <footer>
-        <section class="contatos">
-            <h1>Contatos:</h1>
-            <ul>
-                <li>(11) 99710-2604</li>
-                <li>gi.ribeirodefrancisco@gmail.com</li>
-            </ul>
-        </section>
-
-        <section class="sobre">
-            <ul>
-                <li><a href="#"></i> > Sobre Nós</a></li>
-                <li><a href="#"></i> > Sobre a plataforma</a></li>
-            </ul>
-        </section>
+        <p>Contatos:</p>
+        <img src="assets/whatsapp.png" alt="Ícone do WhatsApp" class="icon">
+        <p class="num">(11) 99710-2604</p>
+        <img src="assets/mail.png" alt="Ícone do Gmail" class="icon">
+        <p class="email">gi.ribeirodefrancisco@gmail.com</p>
+        <div class="linha-vertical"></div>
+        <a href="indexSobreNos.html" class="sobre-nos">Sobre Nós</a>
+        <a href="indexSobrePlataforma.html" class="sobre-plataforma">Sobre a plataforma</a>
     </footer>
 
-  <!-- Swiper JS -->
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <!-- JS externo -->
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
